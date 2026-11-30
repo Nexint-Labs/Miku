@@ -1,5 +1,7 @@
 module.exports = {
-    pluginName: "Miku", // Plugin Name lol
-    pluginVer: "0.7.2-dev",
-    pluginFile: "miku.jpg"
+    appName: "Miku", // Plugin Name lol
+    appVer: "0.7.2-dev",
+    pluginFile: "miku.jpg",
+    updateName: "@Nexint/Lumina",
+    updateURL: "https://github.com/Nexint-Labs/Lumina",
 }
