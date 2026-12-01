@@ -1,4 +1,5 @@
-const { botName, botFile } = require("#config/core/core")
+const { getConfig } = require("@nexint/lumina/core/getConfig")
+const { appName, pluginFile, } = getConfig("cosmetic/config")
 
 // Just an alternate way to construct!
 // This is pre-configured with my file host :P
@@ -11,8 +12,8 @@ const host = baseURL + endpoint + key
 
 module.exports = {
     pfp: {
-        desc: `${botName}bot PFP`,
-        url: `${host}${botFile}${modifiers}`,
+        desc: `${appName}bot PFP`,
+        url: `${host}${pluginFile}${modifiers}`,
     },
     warning: {
         desc: `Warning`,
